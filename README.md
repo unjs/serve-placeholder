@@ -3,7 +3,7 @@
 <!-- automd:badges color=yellow -->
 
 [![npm version](https://img.shields.io/npm/v/serve-placeholder?color=yellow)](https://npmjs.com/package/serve-placeholder)
-[![npm downloads](https://img.shields.io/npm/dm/serve-placeholder?color=yellow)](https://npmjs.com/package/serve-placeholder)
+[![npm downloads](https://img.shields.io/npm/dm/serve-placeholder?color=yellow)](https://npm.chart.dev/serve-placeholder)
 
 <!-- /automd -->
 
@@ -40,10 +40,13 @@ npm install serve-placeholder
 yarn add serve-placeholder
 
 # pnpm
-pnpm install serve-placeholder
+pnpm add serve-placeholder
 
 # bun
 bun install serve-placeholder
+
+# deno
+deno install npm:serve-placeholder
 ```
 
 <!-- /automd -->
